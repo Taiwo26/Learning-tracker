@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Tracker</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="top">
+        <h1>Learning Tracker</h1>
+        <span id="streak" class="streak">0 day streak</span>
+    </header>
+
+    <main class="dashboard">
+
+        <section class="col">
+            <div id="revisit" class="card revisit" hidden>
+                <h3>Revisit</h3>
+                <p id="revisit-when" class="muted"></p>
+                <p id="revisit-text" class="revisit-text"></p>
+                <div class="actions">
+                    <button id="revisit-clear" class="btn">Still clear</button>
+                    <button id="revisit-refresh" class="btn btn-ghost">Refresh me</button>
+                </div>
+            </div>
+
+
+            <div class="card">
+                <h3>Today</h3>
+                <p class="prompt">What did you learn today?</p>
+
+                <div id="week" class="week" aria-label="Last 7 days"></div>
+
+                <label for="entry-input">Entry</label>
+                <input id="entry-input" type="text" placeholder="Learned about ...">
+
+                <label for="entry-project">Project (optional)</label>
+                <select id="entry-project" class="field"></select>
+
+                <button id="add-btn" class="btn">Add entry</button>
+
+                <ul id="entries"></ul>
+            </div>
+
+            
+        </section>
+
+        <section class="col">
+            <div class="card">
+                <h3>Projects</h3>
+                <label for="project-name">Project name</label>
+                <input id="project-name" type="text" placeholder="Mobile App Redesign">
+                <label for="project-desc">Description</label>
+                <input id="project-desc" type="text" placeholder="Design system + UI prototype">
+                <button id="project-btn" class="btn">Add project</button>
+                <div id="project-list"></div>
+            </div>
+        </section>
+
+        <section class="col">
+            <div class="card">
+                <h3>Next up</h3>
+                <span id="nextup-left" class="muted">0 left</span>
+                <label for="nextup-input">What's next?</label>
+                <input id="nextup-input" type="text" placeholder="Watch algorithms video">
+                <button id="nextup-btn" class="btn">Add</button>
+                <ul id="nextup-list"></ul>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
